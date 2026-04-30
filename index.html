@@ -3,30 +3,32 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Igot, Red Evan I. — Backend Engineer</title>
+  <title>Red Evan I. Igot — Backend Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,300;0,400;0,500;1,300&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
 
+  <!-- Nav -->
   <nav id="nav">
-    <a href="#" class="nav-logo">Igot, Red Evan I. <span>|</span></a>
+    <a href="#" class="nav-logo">Igot, Red Evan I. <span>/</span></a>
     <ul class="nav-links">
-      <li><a href="#about">about</a></li>
-      <li><a href="#skills">skills</a></li>
-      <li><a href="#projects">projects</a></li>
-      <li><a href="#contact">contact</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
 
+  <!-- Hero -->
   <section class="hero" id="home">
     <div class="hero-content">
       <p class="hero-eyebrow">Backend Engineer · 3rd Year BSCS</p>
-      <h1 class="hero-name">Red Evan<br /><strong>I. Igot</strong></h1>
+      <h1 class="hero-name">Red Evan I. Igot<br /><strong>dela Cruz</strong></h1>
       <p class="hero-desc">
         I build <b>distributed systems</b>, cloud infrastructure, and developer tooling.
-        Studying at <b>University of Caloocan City</b> — interested in event-driven architecture,
+        Studying at <b>Red Evan I. Igot</b> — interested in event-driven architecture,
         API design, and systems that hold up under pressure.
       </p>
       <div class="hero-cta">
@@ -34,12 +36,32 @@
         <a href="#contact" class="btn btn-outline">Contact</a>
       </div>
     </div>
+
+    <!--
+      PROFILE PHOTO
+      Replace the src="" below with the path to your photo.
+      Example: src="images/profile.jpg"
+      Recommended: square or portrait crop, at least 440×560px.
+    -->
+    <div class="hero-photo-wrap">
+      <div class="hero-photo">
+        <img src="./assets/formal.png" alt="Red Evan I. Igot" id="profile-img" />
+        <div class="photo-placeholder">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/>
+          </svg>
+          <!-- <span>your photo here</span> -->
+        </div>
+      </div>
+    </div>
+
     <div class="hero-availability">
       <div class="dot"></div>
       open to internships
     </div>
   </section>
 
+  <!-- About -->
   <section id="about">
     <div class="section-header">
       <span class="section-num">01</span>
@@ -58,24 +80,23 @@
           but work under pressure.
         </p>
         <p class="about-text">
-          When I'm not writing backend code, I'm doing feasibility research on new stacks,
-          load testing systems I've built, or figuring out where my ceiling is.
+          When I'm not writing backend code, I spend my time leisurely relaxing.
         </p>
       </div>
       <div>
         <div class="info-row"><span class="info-key">Name</span><span class="info-val">Red Evan I. Igot</span></div>
         <div class="info-row"><span class="info-key">Age</span><span class="info-val">20</span></div>
-        <div class="info-row"><span class="info-key">Location</span><span class="info-val">Caloocan City North, Philippines</span></div>
-        <div class="info-row"><span class="info-key">University</span><span class="info-val">University of Caloocan City</span></div>
+        <div class="info-row"><span class="info-key">Location</span><span class="info-val">Caloocan City, Philippines</span></div>
+        <div class="info-row"><span class="info-key">University</span><span class="info-val">Red Evan I. Igot</span></div>
         <div class="info-row"><span class="info-key">Degree</span><span class="info-val">BS Computer Science</span></div>
         <div class="info-row"><span class="info-key">Year Level</span><span class="info-val">3rd Year</span></div>
-        <div class="info-row"><span class="info-key">Email</span><span class="info-val">redevanigot@gmail.com</span></div>
-        <div class="info-row"><span class="info-key">Contact No.</span><span class="info-val">+639543610849</span></div>
+        <div class="info-row"><span class="info-key">Email</span><span class="info-val">igot.redevan.iranta@gmail.com</span></div>
         <div class="info-row"><span class="info-key">Status</span><span class="info-val red">● Open to Internships</span></div>
       </div>
     </div>
   </section>
 
+  <!-- Skills -->
   <section class="skills" id="skills">
     <div class="section-header">
       <span class="section-num">02</span>
@@ -110,15 +131,15 @@
           <span class="skill-tag primary">AWS Lambda</span>
           <span class="skill-tag primary">API Gateway</span>
           <span class="skill-tag">DynamoDB</span>
+          <span class="skill-tag">EC2</span>
           <span class="skill-tag">Firebase</span>
-          <span class="skill-tag">AWS Cognito</span>
           <span class="skill-tag primary">GitHub Actions</span>
         </div>
       </div>
       <div>
         <p class="skill-group-title">Databases</p>
         <div class="skill-tags">
-          <span class="skill-tag primary">PostgreSQL</span>
+          <span class="skill-tag primary">PostgreSQL / RDS</span>
           <span class="skill-tag">DynamoDB</span>
           <span class="skill-tag">Firestore</span>
           <span class="skill-tag">MySQL</span>
@@ -148,111 +169,134 @@
     </div>
   </section>
 
+  <!-- Projects -->
   <section id="projects">
     <div class="section-header">
       <span class="section-num">03</span>
       <h2 class="section-title">Projects</h2>
     </div>
 
+    <!-- Easter Gateway -->
     <div class="project-item reveal">
-      <div class="project-header">
-        <div class="project-meta">
-          <p class="project-num">001</p>
-          <h3 class="project-name">Easter Gateway</h3>
-          <p class="project-desc">
-            A horizontally scalable API gateway built from scratch — JWT authentication,
-            reverse proxying, per-client rate limiting via Redis, and structured request logging.
-            Stress-tested to ~650 req/s. Designed for multi-replica horizontal scaling.
-          </p>
-          <div class="project-stack">
-            <span class="stack-chip">Node / Express</span>
-            <span class="stack-chip">Docker</span>
-            <span class="stack-chip">Nginx</span>
-            <span class="stack-chip">Redis</span>
+      <div class="project-body">
+        <div class="project-left">
+          <div class="project-header">
+            <div class="project-meta">
+              <p class="project-num">001</p>
+              <h3 class="project-name">Easter Gateway</h3>
+              <p class="project-desc">
+                A horizontally scalable API gateway built from scratch — JWT authentication,
+                reverse proxying, per-client rate limiting via Redis, and structured request logging.
+                Stress-tested to ~650 req/s. Designed for multi-replica horizontal scaling.
+              </p>
+              <div class="project-stack">
+                <span class="stack-chip">Node / Express</span>
+                <span class="stack-chip">Docker</span>
+                <span class="stack-chip">Nginx</span>
+                <span class="stack-chip">Redis</span>
+              </div>
+            </div>
+            <div class="project-badges">
+              <span class="badge badge-red">Solo</span>
+              <span class="badge badge-gray">Infra / DevOps</span>
+            </div>
+          </div>
+          <div class="project-stats">
+            <div class="stat"><div class="stat-val">~650</div><div class="stat-label">req/s ceiling</div></div>
+            <div class="stat"><div class="stat-val">4</div><div class="stat-label">gateway features</div></div>
+            <div class="stat"><div class="stat-val">H-Scale</div><div class="stat-label">multi-replica ready</div></div>
           </div>
         </div>
-        <div class="project-badges">
-          <span class="badge badge-red">Solo</span>
-          <span class="badge badge-gray">Infra / DevOps</span>
+        <div class="project-image">
+          <img src="./assets/easter_gateway.png" alt="Easter Gateway screenshot" class="reveal-img" />
         </div>
-      </div>
-      <div class="project-stats">
-        <div class="stat"><div class="stat-val">~650</div><div class="stat-label">req/s ceiling</div></div>
-        <div class="stat"><div class="stat-val">4</div><div class="stat-label">gateway features</div></div>
-        <div class="stat"><div class="stat-val">H-Scale</div><div class="stat-label">multi-replicable ready</div></div>
       </div>
     </div>
 
+    <!-- AIDE -->
     <div class="project-item reveal">
-      <div class="project-header">
-        <div class="project-meta">
-          <p class="project-num">002</p>
-          <h3 class="project-name">AIDE</h3>
-          <p class="project-desc">
-            Solo-built microservice school management system — 7 independently containerized services
-            communicating via event-driven architecture. Includes enrollment, grading, payments,
-            course management, professor ratings, a separate identity system, and a full admin dashboard.
-            Deployed on AWS with automated CI/CD on release branch push.
-          </p>
-          <div class="project-stack">
-            <span class="stack-chip">Node / Express</span>
-            <span class="stack-chip">AWS API Gateway</span>
-            <span class="stack-chip">Neon</span>
-            <span class="stack-chip">Docker</span>
-            <span class="stack-chip">AWS Cognito</span>
-            <span class="stack-chip">CloudWatch</span>
-            <span class="stack-chip">GitHub Actions</span>
-            <span class="stack-chip">EventBridge + SQS</span>
+      <div class="project-body">
+        <div class="project-left">
+          <div class="project-header">
+              <div class="project-meta">
+                <p class="project-num">002</p>
+                <h3 class="project-name">AIDE</h3>
+                <p class="project-desc">
+                  Solo-built microservice school management system — 7 independently containerized services
+                  communicating via event-driven architecture. Includes enrollment, grading, payments,
+                  course management, professor ratings, a separate identity system, and a full admin dashboard.
+                  Deployed on AWS with automated CI/CD on release branch push.
+                </p>
+                <div class="project-stack">
+                  <span class="stack-chip">Node / Express</span>
+                  <span class="stack-chip">AWS API Gateway</span>
+                  <span class="stack-chip">RDS</span>
+                  <span class="stack-chip">Docker</span>
+                  <span class="stack-chip">GitHub Actions</span>
+                  <span class="stack-chip">Event-driven</span>
+                </div>
+              </div>
+              <div class="project-badges">
+                <span class="badge badge-red">Solo</span>
+                <span class="badge badge-gray">Microservices</span>
+              </div>
+            </div>
+            <div class="project-stats">
+              <div class="stat"><div class="stat-val">7</div><div class="stat-label">independent services</div></div>
+              <div class="stat"><div class="stat-val">Event</div><div class="stat-label">-driven comms</div></div>
+              <div class="stat"><div class="stat-val">CI/CD</div><div class="stat-label">auto-deploy on release</div></div>
+            </div>
+          </div>
+          <div class="project-image">
+            <img src="./assets/aide.png" alt="Easter Gateway screenshot" class="reveal-img" />
           </div>
         </div>
-        <div class="project-badges">
-          <span class="badge badge-red">Solo</span>
-          <span class="badge badge-gray">Microservices</span>
-        </div>
       </div>
-      <div class="project-stats">
-        <div class="stat"><div class="stat-val">7</div><div class="stat-label">independent services</div></div>
-        <div class="stat"><div class="stat-val">Event</div><div class="stat-label">-driven comms</div></div>
-        <div class="stat"><div class="stat-val">CI/CD</div><div class="stat-label">auto-deploy on release</div></div>
-      </div>
-    </div>
+      
 
+    <!-- AEROSAUR -->
     <div class="project-item reveal">
-      <div class="project-header">
-        <div class="project-meta">
-          <p class="project-num">003</p>
-          <h3 class="project-name">AEROSAUR</h3>
-          <p class="project-desc">
-            Smart air purifier with integrated real-time air quality monitoring — spanning embedded firmware,
-            mobile app, and cloud infrastructure. Led a team of 7 as architect, PM, and QA lead.
-            Conducted feasibility research on MQTT, BLE provisioning, and AWS integration.
-            Designed the full system architecture across hardware, mobile, and cloud layers.
-          </p>
-          <div class="project-stack">
-            <span class="stack-chip">ESP-IDF</span>
-            <span class="stack-chip">Flutter</span>
-            <span class="stack-chip">Node / Express</span>
-            <span class="stack-chip">AWS IoT Core</span>
-            <span class="stack-chip">AWS Lambda</span>
-            <span class="stack-chip">API Gateway</span>
-            <span class="stack-chip">Firebase</span>
-            <span class="stack-chip">MQTT</span>
-            <span class="stack-chip">BLE</span>
+      <div class="project-body">
+        <div class="project-left">
+          <div class="project-header">
+            <div class="project-meta">
+              <p class="project-num">003</p>
+              <h3 class="project-name">AEROSAUR</h3>
+              <p class="project-desc">
+                Smart air purifier with integrated real-time air quality monitoring — spanning embedded firmware,
+                mobile app, and cloud infrastructure. Led a team of 7 as architect, PM, and QA lead.
+                Conducted feasibility research on MQTT, BLE provisioning, and AWS integration.
+                Designed the full system architecture across hardware, mobile, and cloud layers.
+              </p>
+              <div class="project-stack">
+                <span class="stack-chip">ESP-IDF</span>
+                <span class="stack-chip">Flutter</span>
+                <span class="stack-chip">Node / Express</span>
+                <span class="stack-chip">AWS</span>
+                <span class="stack-chip">Firebase</span>
+                <span class="stack-chip">MQTT</span>
+                <span class="stack-chip">BLE</span>
+              </div>
+            </div>
+            <div class="project-badges">
+              <span class="badge badge-red">Team Lead</span>
+              <span class="badge badge-gray">IoT + Cloud</span>
+            </div>
+          </div>
+          <div class="project-stats">
+            <div class="stat"><div class="stat-val">7</div><div class="stat-label">person team</div></div>
+            <div class="stat"><div class="stat-val">3</div><div class="stat-label">system layers</div></div>
+            <div class="stat"><div class="stat-val">PM+QA</div><div class="stat-label">+ architect</div></div>
           </div>
         </div>
-        <div class="project-badges">
-          <span class="badge badge-red">Team Lead</span>
-          <span class="badge badge-gray">IoT + Cloud + Mobile</span>
+          <div class="project-image">
+            <img src="./assets/aerosaur.png" alt="Easter Gateway screenshot" class="reveal-img" />
+          </div>
         </div>
       </div>
-      <div class="project-stats">
-        <div class="stat"><div class="stat-val">7</div><div class="stat-label">person team</div></div>
-        <div class="stat"><div class="stat-val">3</div><div class="stat-label">system layers</div></div>
-        <div class="stat"><div class="stat-val">PM+QA</div><div class="stat-label">+ Architect</div></div>
-      </div>
-    </div>
   </section>
 
+  <!-- Contact -->
   <section class="contact" id="contact">
     <div class="section-header" style="justify-content:center;">
       <span class="section-num">04</span>
@@ -264,14 +308,14 @@
       If you're building something interesting, I'd like to hear about it.
     </p>
     <div class="contact-links reveal">
-      <a href="mailto:redevanigot@gmail.com" class="contact-link">✉ redevanigot@gmail.com</a>
-      <a class="contact-link">+639543610849</a>
+      <a href="mailto:igot.redevan.iranta@gmail.com" class="contact-link">✉ igot.redevan.iranta@gmail.com</a>
       <a href="https://github.com/RedPatata13" target="_blank" class="contact-link">GitHub</a>
-      <a href="https://linkedin.com/in/yourusername" target="_blank" class="contact-link">LinkedIn</a>
-      <a href="#" class="contact-link">↓ Resume PDF</a>
+      <a href="https://www.linkedin.com/in/red-evan-i-igot-730435406/" target="_blank" class="contact-link">LinkedIn</a>
+      <a href="https://drive.google.com/file/d/1ehwWvatSMSmgGZm8wwRfwFb9Se5kZ4KP/view?usp=sharing" target="_blank" class="contact-link">↓ Resume PDF</a>
     </div>
   </section>
 
+  <!-- Footer -->
   <footer>
     <span>© 2026 Red Evan I. Igot</span>
     <span>vanilla HTML/CSS/JS · GitHub Pages</span>
